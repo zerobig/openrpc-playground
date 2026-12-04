@@ -1,5 +1,5 @@
 export const en = {
-  'app.title': 'OpenRPC Viewer',
+  'app.title': 'OpenRPC Viewer & Playground',
   'app.load': 'Load',
   'app.urlPlaceholder': 'OpenRPC JSON URL (e.g. /openrpc.json)',
   'app.searchPlaceholder': 'Search methods and types…',

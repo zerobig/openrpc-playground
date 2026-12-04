@@ -1,7 +1,7 @@
 import type { DictKey } from './en';
 
 export const ru: Record<DictKey, string> = {
-  'app.title': 'OpenRPC Viewer',
+  'app.title': 'OpenRPC Viewer & Playground',
   'app.load': 'Загрузить',
   'app.urlPlaceholder': 'URL к OpenRPC JSON (например, /openrpc.json)',
   'app.searchPlaceholder': 'Поиск методов и типов…',
