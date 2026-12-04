@@ -5,7 +5,7 @@
 [![CI](https://github.com/zerobig/openrpc-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/zerobig/openrpc-playground/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue.svg)](tsconfig.json)
-[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://zerobig.github.io/openrpc-playground/?spec=https://raw.githubusercontent.com/zerobig/openrpc-playground/main/demo/ethereum-simple.json)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://zerobig.github.io/openrpc-playground/?lang=en&spec=https://raw.githubusercontent.com/zerobig/openrpc-playground/main/demo/ethereum-simple.json)
 
 A standalone, browser-based viewer and playground for
 [OpenRPC](https://spec.open-rpc.org/) schemas. Load a schema by URL, browse
